@@ -52,7 +52,8 @@ open. Each GM sets up their own computer with their own Claude account.
 
 - Create, import and edit actors, items, journals, roll tables and scenes, including walls,
   doors, lights and tokens
-- Read your documents, maps and pictures from a folder on your computer
+- Read your documents, maps and pictures from the `GM AI Assistant Files` folder,
+  which is in Documents on Windows and in your home folder on a Mac
 - Help at the table: roll for NPCs, run the encounter, show handouts
 - Look up rules in your compendiums, and search the web
 - Keep campaign notes in your world, so later requests build on earlier ones
@@ -82,6 +83,12 @@ To hear about new versions, click **Watch** → **Custom** → **Releases** on t
 Uninstall the module in Foundry. On your computer, delete the `GM AI Assistant` folder, the
 desktop shortcut, and `.gm-ai-assistant` in your home folder. `GM AI Assistant Files` holds
 your own files, so check it before deleting it.
+
+## Support
+
+GM AI Assistant is free, and every feature stays free. If it has helped your game, you can
+[buy me a coffee on Ko-fi](https://ko-fi.com/aviadpineles47076). Donations support my work on
+the module; they don't pay for Claude, which you use on your own plan.
 
 ## License
 
