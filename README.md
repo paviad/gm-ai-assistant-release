@@ -13,6 +13,10 @@ Only you see your request and the answer. The work is done by Claude Code, Anthr
 program, running on your computer under your own Claude account. There is no API key and no
 server of ours in between.
 
+[![Watch the demo video: a station map becomes a playable scene](docs/demo.jpg)](https://paviad.github.io/gm-ai-assistant-release/)
+
+*Watch the demo (71 seconds, no sound). It shows a real run, sped up, with some chat text redrawn or shortened.*
+
 This repository holds releases only; the code is inside each release.
 
 ## What you need
